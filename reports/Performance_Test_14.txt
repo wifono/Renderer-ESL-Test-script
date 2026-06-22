@@ -1,10 +1,23 @@
 Performance Test 14
-Date: 21. 1. 2025 9:16:22
+Date: 6/11/2026, 12:55:38 PM
 ---------------------------------------------
-Total Time: 61.78 seconds
-Total Images Processed: 25000
-Total Images Saved: 14000
-Total Errors: 0
+Konfigurácia: 20 workerov, batch 100, max 5000 obr., max 480s
+Dôvod ukončenia: Dokončené
+Total Time: 45.24 seconds
+---------------------------------------------
+Total Images Processed: 5000
+Total Images Valid:     5000
+Total Images Invalid:   0 (0.0%)
+  → uložené v: ./images_invalid
+Total HTTP Errors:      0
+Total Errors (spolu):   0
+---------------------------------------------
+Retry Summary:
+  Unikátnych requestov retried: 0
+  Celkom retry pokusov:         0
+  Úspešne dokončené cez retry:  0
+  Zostatok vo fronte (timeout): 0
+  (žiadne retry)
 ---------------------------------------------
 Error Summary:
 

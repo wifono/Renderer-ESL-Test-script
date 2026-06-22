@@ -1,0 +1,23 @@
+Performance Test 36
+Date: 6/12/2026, 9:22:20 AM
+---------------------------------------------
+Konfigurácia: 20 workerov, batch 160, max 2000 obr., max 300s
+Dôvod ukončenia: Dokončené
+Total Time: 16.52 seconds
+---------------------------------------------
+Total Images Processed: 2000
+Total Images Valid:     2000
+Total Images Invalid:   0 (0.0%)
+  → uložené v: ./images_invalid
+Total HTTP Errors:      0
+Total Errors (spolu):   0
+---------------------------------------------
+Retry Summary:
+  Unikátnych requestov retried: 0
+  Celkom retry pokusov:         0
+  Úspešne dokončené cez retry:  0
+  Zostatok vo fronte (timeout): 0
+  (žiadne retry)
+---------------------------------------------
+Error Summary:
+

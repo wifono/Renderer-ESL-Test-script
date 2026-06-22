@@ -1,11 +1,23 @@
 Performance Test 6
-Date: 20. 1. 2025 13:21:41
+Date: 6/11/2026, 9:53:42 AM
 ---------------------------------------------
-Total Time: 61.57 seconds
-Total Images Processed: 25000
-Total Images Saved: 3798
-Total Errors: 2
+Konfigurácia: 20 workerov, batch 100, max 5000 obr., max 180s
+Dôvod ukončenia: Dokončené
+Total Time: 66.12 seconds
+---------------------------------------------
+Total Images Processed: 5000
+Total Images Valid:     5000
+Total Images Invalid:   0 (0.0%)
+  → uložené v: ./images_invalid
+Total HTTP Errors:      0
+Total Errors (spolu):   0
+---------------------------------------------
+Retry Summary:
+  Unikátnych requestov retried: 0
+  Celkom retry pokusov:         0
+  Úspešne dokončené cez retry:  0
+  Zostatok vo fronte (timeout): 0
+  (žiadne retry)
 ---------------------------------------------
 Error Summary:
-Request failed for labelId D2930140: HTTP error! Status: 400
-Request failed for labelId D6932998: HTTP error! Status: 400
+

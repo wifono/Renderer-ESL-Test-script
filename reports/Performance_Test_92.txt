@@ -1,0 +1,23 @@
+Performance Test 92
+Date: 6/17/2026, 3:42:12 PM
+---------------------------------------------
+Konfigurácia: 1 workerov, batch 150, max 10000 obr., max 10000s
+Dôvod ukončenia: Dokončené
+Total Time: 156.67 seconds
+---------------------------------------------
+Total Images Processed: 10000
+Total Images Valid:     10000
+Total Images Invalid:   0 (0.0%)
+  → uložené v: ./images_invalid
+Total HTTP Errors:      0
+Total Errors (spolu):   0
+---------------------------------------------
+Retry Summary:
+  Unikátnych requestov retried: 0
+  Celkom retry pokusov:         0
+  Úspešne dokončené cez retry:  0
+  Zostatok vo fronte (timeout): 0
+  (žiadne retry)
+---------------------------------------------
+Error Summary:
+

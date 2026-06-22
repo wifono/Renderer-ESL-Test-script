@@ -1,0 +1,26 @@
+Performance Test 50
+Date: 6/12/2026, 11:02:31 AM
+---------------------------------------------
+Konfigurácia: 20 workerov, batch 160, max 5000 obr., max 300s
+Dôvod ukončenia: Dokončené
+Total Time: 40.75 seconds
+---------------------------------------------
+Total Images Processed: 5000
+Total Images Valid:     5000
+Total Images Invalid:   0 (0.0%)
+  → uložené v: ./images_invalid
+Total HTTP Errors:      0
+Total Errors (spolu):   0
+---------------------------------------------
+Retry Summary:
+  Unikátnych requestov retried: 1
+  Celkom retry pokusov:         2
+  Úspešne dokončené cez retry:  1
+  Zostatok vo fronte (timeout): 0
+
+Retry detail:
+  [2026-06-12T09:02:12.005Z] D3717494 (MASO_V01.xsl) | pokus #0 | HTTP 500 | ↻
+  [2026-06-12T09:02:12.201Z] D3717494 (MASO_V01.xsl) | pokus #2 | OK | ✓
+---------------------------------------------
+Error Summary:
+

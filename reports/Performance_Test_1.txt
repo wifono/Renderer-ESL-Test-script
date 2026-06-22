@@ -1,10 +1,23 @@
 Performance Test 1
-Date: 20. 1. 2025 8:35:11
+Date: 6/11/2026, 8:29:41 AM
 ---------------------------------------------
-Total Time: 346.42 seconds
-Total Images Processed: 15000
-Total Images Saved: 15000
-Total Errors: 0
+Konfigurácia: 20 workerov, batch 100, max 20000 obr., max 180s
+Dôvod ukončenia: Dokončené
+Total Time: 156.74 seconds
+---------------------------------------------
+Total Images Processed: 20000
+Total Images Valid:     19999
+Total Images Invalid:   1 (0.0%)
+  → uložené v: ./images_invalid
+Total HTTP Errors:      0
+Total Errors (spolu):   1
+---------------------------------------------
+Retry Summary:
+  Unikátnych requestov retried: 0
+  Celkom retry pokusov:         0
+  Úspešne dokončené cez retry:  0
+  Zostatok vo fronte (timeout): 0
+  (žiadne retry)
 ---------------------------------------------
 Error Summary:
-
+Invalid image D4438861 — príliš malý (0.6 KB) | template: MASO_V01.xsl
