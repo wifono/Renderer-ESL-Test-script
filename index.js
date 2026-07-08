@@ -83,8 +83,13 @@ const generateRandomData = () => {
   switch (randomTemplate) {
     case 'default':
       return {
-        width: 400,
-        height: 300,
+        width: 200,
+        height: 200,
+        html_path: '7cd67068-b91b-4124-8738-efa2ad924e4b',
+        multi: false,
+        rotation: 0,
+        products: '1',
+        tag_type: '',
         data: {
           _id: '6a1d8e94c0edb5828392302e',
           store: 'DEFAULT_STORE_CODE',
@@ -142,7 +147,7 @@ const logRetry = (sku, template, attemptNum, success, reason) => {
   );
 };
 
-const SAVE_VALID_IMAGES = true;
+const SAVE_VALID_IMAGES = false;
 
 const saveImage = (buffer, sku, template) => {
   const { valid, reason } = isValidPng(buffer);
